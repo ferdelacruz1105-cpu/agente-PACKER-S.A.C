@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Asistente Empresarial - PACKER S.A.C.</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main class="chat">
+    <div class="chat-header">
+      <h2>Asistente Empresarial — PACKER S.A.C.</h2>
+      <button type="button" id="newChatBtn" class="btn-secondary">Nueva conversación</button>
+    </div>
+
+    <label for="agent">Seleccionar agente especializado</label>
+    <select id="agent">
+      <option value="agente1">Agente 1: Packercito (Atención Comercial y Cotizaciones)</option>
+      <option value="agente2">Agente 2: Soporte Operativo (Incidencias, Diseño y Logística)</option>
+    </select>
+
+    <div id="messages" aria-live="polite"></div>
+
+    <form id="chatForm">
+      <input id="message" placeholder="Escribe tu consulta para PACKER S.A.C." required autocomplete="off">
+      <button type="submit">Enviar</button>
+    </form>
+  </main>
+  <script src="/static/script.js"></script>
+</body>
+</html>
