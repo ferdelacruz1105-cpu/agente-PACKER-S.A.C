@@ -1,10 +1,16 @@
 [project]
 name = "laboratorio-foundry"
 version = "0.1.0"
-description = "Add your description here"
+description = "PACKER S.A.C. Flask app integrated with Azure AI Foundry"
 readme = "README.md"
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "flask",
+    "python-dotenv",
+    "azure-ai-projects",
+    "azure-identity",
+    "openai",
+]
 
 [project.scripts]
 laboratorio-foundry = "laboratorio_foundry:main"
